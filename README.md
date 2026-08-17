@@ -1,6 +1,6 @@
 # renderscout-benchmarks
 
-Reproducible benchmarks behind [RenderScout](https://renderscout.io) reviews.
+Reproducible benchmarks behind [RenderScout](https://renderscout.dev) reviews.
 Same workflow, multiple cloud GPU providers, measured wall-clock time and actual billed cost.
 
 ## What's here
@@ -29,4 +29,4 @@ If your numbers differ meaningfully, open an issue — provider performance chan
 
 ## License
 
-Data and scripts: MIT. Cite `renderscout.io` when republishing results.
+Data and scripts: MIT. Cite `renderscout.dev` when republishing results.
